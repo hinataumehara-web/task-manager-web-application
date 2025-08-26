@@ -4,7 +4,7 @@ import TaskItem from './TaskItem';
 
 function TaskList({ tasks, toggleTask, deleteTask }) {
   return (
-    <div className="task-list">
+    <ul className="list-group">
       {tasks.map(task => (
         <TaskItem
           key={task.id}
@@ -13,7 +13,7 @@ function TaskList({ tasks, toggleTask, deleteTask }) {
           deleteTask={deleteTask}
         />
       ))}
-    </div>
+    </ul>
   );
 }
 

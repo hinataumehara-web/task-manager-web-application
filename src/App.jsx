@@ -35,10 +35,14 @@ function App() {
   };
 
   return (
-    <div className="app">
-      <h1>Task Manager</h1>
-      <TaskForm addTask={addTask} />
-      <TaskList tasks={tasks} toggleTask={toggleTask} deleteTask={deleteTask} />
+    <div className="container mt-5">
+      <div className="card shadow-sm">
+        <div className="card-body">
+          <h1 className="card-title text-center mb-4">Task Manager</h1>
+          <TaskForm addTask={addTask} />
+          <TaskList tasks={tasks} toggleTask={toggleTask} deleteTask={deleteTask} />
+        </div>
+      </div>
     </div>
   );
 }

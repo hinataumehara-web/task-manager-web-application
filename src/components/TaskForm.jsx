@@ -12,14 +12,15 @@ function TaskForm({ addTask }) {
   };
 
   return (
-    <form onSubmit={handleSubmit}>
+    <form onSubmit={handleSubmit} className="d-flex mb-4">
       <input
         type="text"
-        className="input"
+        className="form-control me-2"
         value={value}
         onChange={e => setValue(e.target.value)}
         placeholder="Add a new task"
       />
+      <button type="submit" className="btn btn-primary">Add</button>
     </form>
   );
 }
